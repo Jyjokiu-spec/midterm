@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Fragment_A">
+
+    <!-- SURNAME -->
+    <EditText
+        android:id="@+id/mc_edit_surname"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Surname"
+        android:inputType="textPersonName"
+        android:minHeight="48dp"
+        android:layout_margin="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- SALARY -->
+    <EditText
+        android:id="@+id/mc_edit_salary"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Salary"
+        android:inputType="numberDecimal"
+        android:digits="0123456789."
+        android:minHeight="48dp"
+        android:layout_margin="16dp"
+        app:layout_constraintTop_toBottomOf="@id/mc_edit_surname"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- RENT -->
+    <EditText
+        android:id="@+id/mc_edit_rent"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Rent"
+        android:inputType="numberDecimal"
+        android:digits="0123456789."
+        android:minHeight="48dp"
+        android:layout_margin="16dp"
+        app:layout_constraintTop_toBottomOf="@id/mc_edit_salary"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- FOOD -->
+    <EditText
+        android:id="@+id/mc_edit_food"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Food"
+        android:inputType="numberDecimal"
+        android:digits="0123456789."
+        android:minHeight="48dp"
+        android:layout_margin="16dp"
+        app:layout_constraintTop_toBottomOf="@id/mc_edit_rent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- YEAR -->
+    <Spinner
+        android:id="@+id/mc_edit_birthyear"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:layout_margin="12dp"
+        app:layout_constraintTop_toBottomOf="@id/mc_edit_food"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/mc_edit_birthmonth"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:layout_constraintHorizontal_weight="4"/>
+
+    <!-- MONTH -->
+    <Spinner
+        android:id="@+id/mc_edit_birthmonth"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:layout_margin="12dp"
+        app:layout_constraintTop_toBottomOf="@id/mc_edit_food"
+        app:layout_constraintStart_toEndOf="@id/mc_edit_birthyear"
+        app:layout_constraintEnd_toStartOf="@id/mc_edit_birthday"
+        app:layout_constraintHorizontal_weight="3"/>
+
+    <!-- DAY -->
+    <Spinner
+        android:id="@+id/mc_edit_birthday"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:layout_margin="12dp"
+        app:layout_constraintTop_toBottomOf="@id/mc_edit_food"
+        app:layout_constraintStart_toEndOf="@id/mc_edit_birthmonth"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="3"/>
+
+    <!-- BUTTON -->
+    <Button
+        android:id="@+id/mc_btn_calculate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Calculate"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/mc_edit_birthyear"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
