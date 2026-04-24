@@ -24,8 +24,6 @@ class Fragment_A : Fragment(R.layout.fragment_a) {
 
         val button = view.findViewById<Button>(R.id.mc_btn_calculate)
 
-        // ----------------------------
-        // ✅ SPINNER DATA SETUP
         val years = (1900..2026).toList()
         birthYear.adapter = ArrayAdapter(
             requireContext(),
@@ -49,8 +47,6 @@ class Fragment_A : Fragment(R.layout.fragment_a) {
             days
         )
 
-        // ----------------------------
-        // BUTTON CLICK
         button.setOnClickListener {
 
             val salaryText = salary.text.toString().trim()
@@ -58,7 +54,6 @@ class Fragment_A : Fragment(R.layout.fragment_a) {
             val foodText = food.text.toString().trim()
             val surnameText = surname.text.toString().trim()
 
-            // ❌ BLOCK empty fields
             if (
                 salaryText.isEmpty() ||
                 rentText.isEmpty() ||
